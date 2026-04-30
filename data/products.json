@@ -1,0 +1,51 @@
+[
+  {"id":"p101","store_id":"s1","name":"Full Cream Milk","price":30,"unit":"500ml","category":"Dairy","emoji":"🥛","available":true},
+  {"id":"p102","store_id":"s1","name":"Fresh Curd","price":25,"unit":"400g","category":"Dairy","emoji":"🫙","available":true},
+  {"id":"p103","store_id":"s1","name":"Amul Butter","price":55,"unit":"100g","category":"Dairy","emoji":"🧈","available":true},
+  {"id":"p104","store_id":"s1","name":"Paneer","price":85,"unit":"200g","category":"Dairy","emoji":"🧀","available":true},
+  {"id":"p105","store_id":"s1","name":"Cheese Slices","price":120,"unit":"200g","category":"Dairy","emoji":"🧀","available":false},
+
+  {"id":"p106","store_id":"s1","name":"Basmati Rice","price":120,"unit":"1kg","category":"Grains","emoji":"🍚","available":true},
+  {"id":"p107","store_id":"s1","name":"Wheat Flour (Atta)","price":45,"unit":"1kg","category":"Grains","emoji":"🌾","available":true},
+  {"id":"p108","store_id":"s1","name":"Toor Dal","price":80,"unit":"500g","category":"Grains","emoji":"🫘","available":true},
+  {"id":"p109","store_id":"s1","name":"Poha","price":35,"unit":"500g","category":"Grains","emoji":"🌾","available":true},
+
+  {"id":"p110","store_id":"s1","name":"Mineral Water","price":20,"unit":"1L","category":"Beverages","emoji":"💧","available":true},
+  {"id":"p111","store_id":"s1","name":"Mango Juice","price":40,"unit":"200ml","category":"Beverages","emoji":"🥭","available":true},
+  {"id":"p112","store_id":"s1","name":"Cold Coffee","price":65,"unit":"250ml","category":"Beverages","emoji":"☕","available":true},
+  {"id":"p113","store_id":"s1","name":"Masala Chai Premix","price":50,"unit":"10 sachets","category":"Beverages","emoji":"🍵","available":true},
+
+  {"id":"p114","store_id":"s1","name":"Aloo Bhujia","price":25,"unit":"150g","category":"Snacks","emoji":"🍟","available":true},
+  {"id":"p115","store_id":"s1","name":"Marie Biscuits","price":30,"unit":"300g","category":"Snacks","emoji":"🍪","available":true},
+  {"id":"p116","store_id":"s1","name":"Roasted Peanuts","price":35,"unit":"200g","category":"Snacks","emoji":"🥜","available":true},
+  {"id":"p117","store_id":"s1","name":"Dark Chocolate","price":75,"unit":"80g","category":"Snacks","emoji":"🍫","available":true},
+
+  {"id":"p118","store_id":"s1","name":"Potato","price":25,"unit":"1kg","category":"Vegetables","emoji":"🥔","available":true},
+  {"id":"p119","store_id":"s1","name":"Onion","price":30,"unit":"1kg","category":"Vegetables","emoji":"🧅","available":true},
+  {"id":"p120","store_id":"s1","name":"Tomato","price":20,"unit":"500g","category":"Vegetables","emoji":"🍅","available":true},
+  {"id":"p121","store_id":"s1","name":"Spinach","price":15,"unit":"bunch","category":"Vegetables","emoji":"🥬","available":false},
+
+  {"id":"p122","store_id":"s1","name":"Bathing Soap","price":35,"unit":"75g","category":"Personal Care","emoji":"🧼","available":true},
+  {"id":"p123","store_id":"s1","name":"Shampoo","price":80,"unit":"80ml","category":"Personal Care","emoji":"🧴","available":true},
+  {"id":"p124","store_id":"s1","name":"Toothpaste","price":45,"unit":"100g","category":"Personal Care","emoji":"🪥","available":true},
+
+  {"id":"p201","store_id":"s2","name":"Organic Full Cream Milk","price":48,"unit":"500ml","category":"Dairy","emoji":"🥛","available":true},
+  {"id":"p202","store_id":"s2","name":"Greek Yogurt","price":70,"unit":"400g","category":"Dairy","emoji":"🫙","available":true},
+  {"id":"p203","store_id":"s2","name":"Pure Desi Ghee","price":180,"unit":"250g","category":"Dairy","emoji":"🧈","available":true},
+
+  {"id":"p204","store_id":"s2","name":"Organic Brown Rice","price":95,"unit":"1kg","category":"Grains","emoji":"🍚","available":true},
+  {"id":"p205","store_id":"s2","name":"Rolled Oats","price":85,"unit":"500g","category":"Grains","emoji":"🌾","available":true},
+  {"id":"p206","store_id":"s2","name":"Quinoa","price":150,"unit":"500g","category":"Grains","emoji":"🫘","available":true},
+
+  {"id":"p207","store_id":"s2","name":"Green Tea","price":120,"unit":"25 bags","category":"Beverages","emoji":"🍵","available":true},
+  {"id":"p208","store_id":"s2","name":"Coconut Water","price":40,"unit":"200ml","category":"Beverages","emoji":"🥥","available":true},
+  {"id":"p209","store_id":"s2","name":"Cold Pressed Juice","price":80,"unit":"250ml","category":"Beverages","emoji":"🧃","available":true},
+
+  {"id":"p210","store_id":"s2","name":"Broccoli","price":60,"unit":"400g","category":"Vegetables","emoji":"🥦","available":true},
+  {"id":"p211","store_id":"s2","name":"Bell Pepper","price":50,"unit":"2 pcs","category":"Vegetables","emoji":"🫑","available":true},
+  {"id":"p212","store_id":"s2","name":"Baby Carrot","price":45,"unit":"250g","category":"Vegetables","emoji":"🥕","available":true},
+  {"id":"p213","store_id":"s2","name":"Kale","price":55,"unit":"bunch","category":"Vegetables","emoji":"🥬","available":true},
+
+  {"id":"p214","store_id":"s2","name":"Organic Almonds","price":160,"unit":"100g","category":"Snacks","emoji":"🌰","available":true},
+  {"id":"p215","store_id":"s2","name":"Mixed Seeds","price":90,"unit":"150g","category":"Snacks","emoji":"🫘","available":true}
+]

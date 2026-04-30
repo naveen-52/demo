@@ -1,0 +1,28 @@
+[
+  {
+    "store_id": "s1",
+    "name": "Sharma Supermarket",
+    "tagline": "Fresh Groceries, Delivered to Your Door",
+    "phone": "919342320611",
+    "fallback_phone": "+91-93423-20611",
+    "address": "123 Market Street, Lajpat Nagar, New Delhi",
+    "timing": "7:00 AM – 10:00 PM, Mon–Sun",
+    "active": true,
+    "delivery_note": "Free delivery above ₹500 · Same-day delivery",
+    "min_order": 100,
+    "currency": "₹"
+  },
+  {
+    "store_id": "s2",
+    "name": "Green Basket",
+    "tagline": "Organic & Fresh, Every Day",
+    "phone": "919342320611",
+    "fallback_phone": "+91-93423-20611",
+    "address": "45 MG Road, Bandra West, Mumbai",
+    "timing": "8:00 AM – 9:00 PM, Mon–Sat",
+    "active": true,
+    "delivery_note": "Free delivery above ₹300 · Organic certified",
+    "min_order": 150,
+    "currency": "₹"
+  }
+]

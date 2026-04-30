@@ -1,0 +1,11 @@
+{
+  "name": "quickcart-pwa",
+  "version": "1.0.0",
+  "description": "WhatsApp-based grocery ordering PWA",
+  "scripts": {
+    "start": "npx serve . --listen 3030",
+    "dev":   "npx serve . --listen 3030"
+  },
+  "keywords": ["whatsapp", "grocery", "pwa"],
+  "license": "MIT"
+}
